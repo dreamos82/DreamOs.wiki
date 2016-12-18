@@ -1,5 +1,6 @@
 
-**LINUX/UNIX**
+**LINUX/UNIX only**
+
 In case you  want to manually update dreamos kernel into grub.img file. 
 
 1. Create a loop device:
