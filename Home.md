@@ -6,3 +6,5 @@ Please notice that currently the main site ([www.dreamos.org](http://www.dreamos
 * [[LoopDevice and FsTab configuration]]
 * [[Roadmap]]
 * [[Git guidelines]]
+
+IRC Channel: #dreamos Server: irc.azzurra.org
