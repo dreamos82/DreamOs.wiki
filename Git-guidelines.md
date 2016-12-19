@@ -1,4 +1,4 @@
-[DRAFT}
+[DRAFT]
 Here some guidelines useful if you want contribute to dreamos:
 
 * Keep Pull Requests as small as possible. 
