@@ -7,3 +7,7 @@ Here some guidelines useful if you want contribute to dreamos:
 * Give a meaningful title to the pull request, and if there is an issue/task related, please mention it in the description.
 
 ## Testing pull requests
+If you want to test a pull request (assume that you already are on main repository): 
+1. git fetch git fetch origin pull/ID/head:branch_name
+2. git checkout branch_name
+3. Test the changes!
