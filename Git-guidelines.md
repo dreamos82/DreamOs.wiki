@@ -9,7 +9,7 @@ Here some guidelines useful if you want contribute to dreamos:
 ## Testing pull requests
 If you want to test a pull request (assume that you working on your own fork): 
 
-* **(Only if you are on your own fork)**
+* **(Do it only if you are on your own fork and do it only the very first time for your repository)**
 You must add a new remote that points to the original fork,
 
     `git remote add upstream https://github.com/inuyasha82/DreamOs.git`
