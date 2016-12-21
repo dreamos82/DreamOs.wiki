@@ -27,3 +27,20 @@ You must add a new remote that points to the original fork,
 * Once you are happy with your test, you can delete the branch with: 
 
     `git branch -d branchname`
+
+## Work with your branch
+
+Once you have downloaded dreamos sources from git (either from your fork, or the main repo), is strongly suggested to create a new branch for each feature you want to implement. 
+
+* To create a new branch: 
+
+    `git branch newbranch`
+* To checkout files from the branch that you have created (if you create a new branch, git doesn't switch to the new branch automatically, you have to do it manually): 
+
+    `git checkout newbranch`
+* You can use a shortcut command that automatically create and checkout the new branch: 
+
+    `git checkout -b newbranch`
+* If you want to publish your branch on github:
+
+    `git push origin newbranch`
