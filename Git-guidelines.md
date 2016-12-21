@@ -9,6 +9,10 @@ Here some guidelines useful if you want contribute to dreamos:
 ## Testing pull requests
 If you want to test a pull request (assume that you already are on main repository): 
 
-1. git fetch git fetch origin pull/ID/head:branch_name
-2. git checkout branch_name
+1. Create a new branch from the pull request:
+
+`git fetch origin pull/ID/head:branch_name`
+2. Chckout the new branch:
+ 
+`git checkout branch_name`
 3. Test the changes!
