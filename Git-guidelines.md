@@ -15,8 +15,7 @@ You must add a new remote that points to the original fork,
 `git remote add upstream https://github.com/inuyasha82/DreamOs.git`
 
 
-2.
-Create a new branch from the pull request:
+2. Create a new branch from the pull request:
 
 `git fetch upstream pull/ID/head:branch_name`
 
