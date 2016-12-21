@@ -12,7 +12,12 @@ If you want to test a pull request (assume that you already are on main reposito
 1. Create a new branch from the pull request:
 
 `git fetch origin pull/ID/head:branch_name`
-2. Chckout the new branch:
+
+2. Checkout the new branch:
  
 `git checkout branch_name`
+
 3. Test the changes!
+4. Once you are happy with your test, you can delete the branch with: 
+
+`git branch -d branchname`
