@@ -7,17 +7,24 @@ Here some guidelines useful if you want contribute to dreamos:
 * Give a meaningful title to the pull request, and if there is an issue/task related, please mention it in the description.
 
 ## Testing pull requests
-If you want to test a pull request (assume that you already are on main repository): 
+If you want to test a pull request (assume that you working on your own fork): 
 
-1. Create a new branch from the pull request:
+1. **(Only if you are on your own fork)**
+You must add a new remote that points to the original fork,
 
-`git fetch origin pull/ID/head:branch_name`
+`git remote add upstream https://github.com/inuyasha82/DreamOs.git`
 
-2. Checkout the new branch:
+
+2.
+Create a new branch from the pull request:
+
+`git fetch upstream pull/ID/head:branch_name`
+
+3. Checkout the new branch:
  
 `git checkout branch_name`
 
-3. Test the changes!
-4. Once you are happy with your test, you can delete the branch with: 
+4. Test the changes!
+5. Once you are happy with your test, you can delete the branch with: 
 
 `git branch -d branchname`
