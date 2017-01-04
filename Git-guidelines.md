@@ -5,6 +5,7 @@ Here some guidelines useful if you want contribute to dreamos:
 * Keep Pull Requests as small as possible. 
 * Every pull request should contain a single feature, single bug fix, single task, etc. Please avoid to create a big pull request that contains different updates.
 * Give a meaningful title to the pull request, and if there is an issue/task related, please mention it in the description.
+* Never include content of a previous Pull Request into e newer one!
 
 ## Testing pull requests
 If you want to test a pull request (assume that you working on your own fork): 
