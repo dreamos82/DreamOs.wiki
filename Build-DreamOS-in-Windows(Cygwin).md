@@ -83,7 +83,7 @@ We will assume
 * All generated binaries written to */opt/cross* (cygwin dir is the root folder)
 * Target platform i686-elf
 
-```export PREFIX="$HOME/opt/cross" TARGET=i686-elf PATH="$PREFIX/bin:$PATH"```
+```export PREFIX="/opt/cross" TARGET=i686-elf PATH="$PREFIX/bin:$PATH"```
 
 **Tip: To compile quicker, if you have got multicore cpu, add -j #CPU option to make**
 
