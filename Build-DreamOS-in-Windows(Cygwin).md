@@ -211,3 +211,5 @@ Comment line
 	./start.sh --compile bochs
 
 Enjoy DreamOS :D
+
+**IMPORTANT: never open Cygwin terminal as administrator or you will be into trouble!**
