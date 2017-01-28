@@ -80,10 +80,14 @@ For example, if you choose to compile GCC 6.1.0 you will need Binutils 2.27.
 
 We will assume
 * GCC and Binutils source code in **$HOME/src/**
-* All generated binaries written to */opt/cross* (cygwin dir is the root folder)
+* All generated binaries written to */opt/cross* (manually create this folder)
 * Target platform i686-elf
 
-```export PREFIX="/opt/cross" TARGET=i686-elf PATH="$PREFIX/bin:$PATH"```
+Type
+
+	export PREFIX="/opt/cross" 
+    export TARGET=i686-elf 
+    export PATH="$PREFIX/bin:$PATH"
 
 **Tip: To compile quicker, if you have got multicore cpu, add -j #CPU option to make**
 
