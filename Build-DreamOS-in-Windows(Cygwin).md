@@ -24,6 +24,8 @@ There will be some packages in *Devel* category.
 * Select **only** *gcc-g++: GNU Compiler Collection (C++)*
 * Now search *make*
 * Select **only** *make: The GNU version of the 'make' utility*
+* Now search *autoconf*
+* Select the latest autoconf version (now it's 2.69)
 
 ## Cross compiler
 
