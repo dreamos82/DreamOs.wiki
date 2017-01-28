@@ -165,7 +165,15 @@ Replace line
 
 With
 
-	display_library: win32, options="legacyF12"
+	display_library: win32
+
+Replace line
+
+	#mouse: enabled=1, type=ps2
+
+With
+
+	mouse: enabled=0, toggle=f12
 
 Assuming **C:\Program Files\Bochs-2.6.8\\** is your bochs installation path:
 Replace line
@@ -174,7 +182,7 @@ Replace line
 
 with
 
-	romimage: file="C:\Program Files\Bochs-2.6.8\BIOS-bochs-latest"
+	romimage: file="C:\Program Files (x86)\Bochs-2.6.8\BIOS-bochs-latest"
 
 Replace line
 
@@ -182,7 +190,7 @@ Replace line
 
 with
 
-	vgaromimage: file="C:\Program Files\Bochs-2.6.8\VGABIOS-lgpl-latest"
+	vgaromimage: file="C:\Program Files (x86)\Bochs-2.6.8\VGABIOS-lgpl-latest"
 
 Replace line
 
